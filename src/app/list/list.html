@@ -1,0 +1,7 @@
+<ul>
+   @if (ListTodos.length<1) {
+    <li>No Todos</li>
+   } @else {
+     <li *ngFor="let todo of ListTodos">{{todo}}</li>
+     }
+</ul>
