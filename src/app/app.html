@@ -10,5 +10,19 @@
     <p #messageContent>HelloWorld</p>
     <p #messageContent>Im the danger</p>
 </app-after-content-init> -->
+<!-- 
+<app-after-view-init-ex></app-after-view-init-ex> -->
 
-<app-after-view-init-ex></app-after-view-init-ex>
+
+
+
+<h3>On Destroy Component Example!</h3>
+
+@if (showcomponent) {
+
+<app-on-destroy-ex></app-on-destroy-ex>
+}@else {
+<p>Component Destroyed</p>
+}
+
+Show : <input type="checkbox" name="checkbox" [(ngModel)]="showcomponent">
